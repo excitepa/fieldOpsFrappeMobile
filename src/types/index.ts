@@ -382,8 +382,10 @@ export interface SurveyDue {
 export interface MasterOption {
   id: string;
   name: string;
-  /** A sub channel's channel, or an outlet type's sub channel (its id); none for a type not placed yet. */
+  /** A sub channel's channel, or an outlet type's sub channel (its id); none for a type not under a sub channel. */
   parent?: string;
+  /** An outlet type's channel (its id); none for an older type no admin has placed yet. */
+  channel?: string;
   /** A distributor's phone number. */
   phone?: string;
 }

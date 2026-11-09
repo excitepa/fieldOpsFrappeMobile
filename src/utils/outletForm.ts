@@ -15,17 +15,19 @@ export const subChannelsOf = (options: OutletFormOptions, channelId?: string): M
   channelId ? (options.subChannels || []).filter((s) => s.parent === channelId) : [];
 
 /**
- * The outlet types to offer for the picks: the sub channel's, plus the types
- * under none yet (an older type, until an admin places it; a list kept from
- * before types had a sub channel is all of those). Nothing until a sub channel
- * is picked, except where there can't be one: the sub channels never loaded
- * (every type), or the channel has none (the unplaced types).
+ * The outlet types to offer for the picks: only those placed under the chosen
+ * channel or sub channel. With a sub channel, its types plus the channel's own
+ * (a type under the channel but no sub channel). Where there can't be a sub
+ * channel (the channel has none, or the sub channels never loaded), the
+ * channel's types. Otherwise nothing until a sub channel is picked. A type
+ * with no channel (an older one no admin has placed) is never offered, nor is
+ * any type from a list kept from before types had a channel.
  */
 export const typesOf = (options: OutletFormOptions, picks: OutletPicks): MasterOption[] => {
-  const types = options.types || [];
-  if (picks.subChannelId) return types.filter((t) => !t.parent || t.parent === picks.subChannelId);
-  if (options.subChannels === undefined) return types;
-  if (picks.channelId && subChannelsOf(options, picks.channelId).length === 0) return types.filter((t) => !t.parent);
+  if (!picks.channelId) return [];
+  const ofChannel = (options.types || []).filter((t) => t.channel === picks.channelId);
+  if (picks.subChannelId) return ofChannel.filter((t) => !t.parent || t.parent === picks.subChannelId);
+  if (options.subChannels === undefined || subChannelsOf(options, picks.channelId).length === 0) return ofChannel;
   return [];
 };
 
