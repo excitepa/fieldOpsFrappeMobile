@@ -5,7 +5,7 @@
 ## 1. Integration Rules
 
 - The API is multi-tenant.
-- Each tenant has its own workspace/base URL, for example `https://demo.fieldops.africa`.
+- Each tenant has its own workspace/base URL, for example `https://demo.dinta.app`.
 - Login must be performed against the correct tenant base URL.
 - All `/agent/*` requests require `Authorization: Bearer <access_token>`.
 - JSON requests use `Content-Type: application/json`.
@@ -17,7 +17,7 @@
 
 | Variable | Default / Example | Purpose |
 |---|---|---|
-| `tenant_base_domain` | `fieldops.africa` | Tenant domain |
+| `tenant_base_domain` | `dinta.app` | Tenant domain |
 | `tenant_subdomain` | `demo` | Tenant/workspace subdomain |
 | `tenant_id` | `{{tenant_subdomain}}` | Tenant ID sent during login |
 | `base_url` | `https://{{tenant_subdomain}}.{{tenant_base_domain}}` | API base URL |

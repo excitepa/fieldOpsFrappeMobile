@@ -6,7 +6,7 @@ _Written 2026-08-28 to hand this session off to a different AI CLI tool. Read th
 
 `fieldOpsFrappeMobile` — a React Native / Expo (TypeScript) mobile app for field agents, talking to a Frappe/ERPNext backend app called `fieldops` (repo: `../FieldOpsFrappe`, **do not edit that repo** — backend is out of scope, integration only).
 
-Backend is multi-tenant via subdomain: tenant `excite` → `https://excite.fieldops.africa`. Auth is bearer-token based.
+Backend is multi-tenant via subdomain: tenant `excite` → `https://excite.dinta.app`. Auth is bearer-token based.
 
 The authoritative spec for what endpoints exist and their exact request/response shapes is:
 `FieldOps_Client_API_Integration_Contract.md` (repo root). **Always check this file before assuming an endpoint's shape.**

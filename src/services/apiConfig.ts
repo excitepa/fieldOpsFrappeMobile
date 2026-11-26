@@ -1,9 +1,11 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const TENANT_BASE_DOMAIN = 'fieldops.africa';
+// Every tenant answers on https://<tenant>.dinta.app. The tenants from before 2026-11-26
+// also keep <tenant>.fieldops.africa, but tenants created since exist only on dinta.app.
+const TENANT_BASE_DOMAIN = 'dinta.app';
 
 // Local development: set EXPO_PUBLIC_API_URL in .env.local (e.g. http://192.168.1.20:8000)
-// to send every tenant's requests to that backend instead of https://<tenant>.fieldops.africa.
+// to send every tenant's requests to that backend instead of https://<tenant>.dinta.app.
 const API_URL_OVERRIDE = process.env.EXPO_PUBLIC_API_URL?.trim().replace(/\/+$/, '');
 
 const ACCESS_TOKEN_KEY = 'fieldops_access_token';
