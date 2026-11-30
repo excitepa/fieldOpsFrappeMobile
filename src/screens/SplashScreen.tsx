@@ -35,11 +35,11 @@ const theme = useTheme();  const styles = createStyles(theme);
     <SafeAreaView style={styles.container}>
       <View style={styles.content}>
         <Animated.View style={[styles.logoWrapper, { opacity: logoOpacity, transform: [{ scale: logoScale }] }]}>
-          <Image source={require('../../assets/logo-icon.png')} style={styles.logo} resizeMode="contain" />
+          <Image source={require('../../assets/logo-icon.png')} style={styles.logo} resizeMode="contain" accessible accessibilityLabel="Dinta" />
         </Animated.View>
 
         <Animated.View style={{ opacity: logoOpacity, alignItems: 'center' }}>
-          <Text style={styles.brandTitle}>FieldOps</Text>
+          <Image source={require('../../assets/dinta-wordmark.png')} style={styles.wordmark} resizeMode="contain" accessible accessibilityLabel="Dinta" />
           <Text style={styles.tagline}>Your field day, in perfect sync.</Text>
         </Animated.View>
       </View>
@@ -66,7 +66,8 @@ const createStyles = (theme: any) => StyleSheet.create({
   content: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: theme.spacing.lg },
   logoWrapper: { width: 120, height: 120, alignItems: 'center', justifyContent: 'center' },
   logo: { width: 110, height: 110 },
-  brandTitle: { fontFamily: theme.fonts.display, fontSize: 36, color: theme.colors.darkText, letterSpacing: -0.5 },
+  // dinta-wordmark.png is 364 x 115.
+  wordmark: { width: 114, height: 36 },
   tagline: { fontFamily: theme.fonts.regular, fontSize: 15, color: theme.colors.darkMuted, marginTop: theme.spacing.xs, textAlign: 'center' },
   footer: { paddingBottom: theme.spacing.xl },
   progressHeader: { flexDirection: 'row', justifyContent: 'space-between', marginBottom: theme.spacing.xs },

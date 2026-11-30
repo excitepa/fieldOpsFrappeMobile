@@ -52,8 +52,7 @@ const theme = useTheme();  const styles = createStyles(theme);
       <ScrollView contentContainerStyle={styles.scrollContent} keyboardShouldPersistTaps="handled">
         {/* Brand Lockup */}
         <View style={styles.brandRow}>
-          <Image source={require('../../assets/logo-icon.png')} style={styles.logoImage} resizeMode="contain" />
-          <Text style={styles.brandWordmark}>FIELDOPS</Text>
+          <Image source={require('../../assets/dinta-logo.png')} style={styles.logoImage} resizeMode="contain" accessible accessibilityLabel="Dinta" />
         </View>
 
         {/* Title Header */}
@@ -142,15 +141,10 @@ const createStyles = (theme: any) => StyleSheet.create({
     gap: theme.spacing.sm,
     marginBottom: theme.spacing.xl,
   },
+  // dinta-logo.png is 546 x 141.
   logoImage: {
-    width: 32,
+    width: 124,
     height: 32,
-  },
-  brandWordmark: {
-    fontFamily: theme.fonts.bold,
-    fontSize: 15,
-    color: theme.colors.textDark,
-    letterSpacing: 1,
   },
   titleSection: {
     marginBottom: theme.spacing.xl,

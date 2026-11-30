@@ -52,7 +52,7 @@ export const Header: React.FC<HeaderProps> = ({
         </Pressable>
       ) : (
         <View style={styles.logoBadge}>
-          <Image source={require('../../assets/logo-icon.png')} style={styles.logoImage} resizeMode="contain" />
+          <Image source={require('../../assets/logo-icon.png')} style={styles.logoImage} resizeMode="contain" accessible accessibilityLabel="Dinta" />
         </View>
       )}
 
