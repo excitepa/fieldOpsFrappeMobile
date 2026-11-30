@@ -410,7 +410,7 @@ const mapCampaign = (raw: any): Campaign => {
     // "Campaign 16 not found" DoesNotExistError on lead creation.
     id: String(raw?.name ?? raw?.id ?? ''),
     name: raw?.campaign_name || raw?.name || 'Untitled Campaign',
-    client: raw?.campaign_type || 'FieldOps',
+    client: raw?.campaign_type || 'Dinta',
     type: raw?.campaign_type || '',
     category: deriveCampaignCategory(modules),
     progress: 0,

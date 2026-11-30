@@ -181,7 +181,7 @@ export const mockCampaigns: Campaign[] = [
   {
     id: 'c3',
     name: 'Q4 Visibility & Audit Sweep',
-    client: 'FieldOps',
+    client: 'Dinta',
     type: 'Execution',
     category: 'Survey',
     progress: 25,

@@ -106,7 +106,7 @@ export const ProfileScreen: React.FC<ProfileScreenProps> = ({ onNavigate, onLogo
         {/* ── Sign Out ─────────────────────────────────────────────────── */}
         <Pressable
           onPress={() => {
-            Alert.alert('Log Out', 'Are you sure you want to sign out of FieldOps?', [
+            Alert.alert('Log Out', 'Are you sure you want to sign out of Dinta?', [
               { text: 'Cancel', style: 'cancel' },
               { text: 'Log Out', style: 'destructive', onPress: onLogout },
             ]);
