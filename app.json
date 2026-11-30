@@ -1,6 +1,6 @@
 {
 	"expo": {
-		"name": "FieldOps",
+		"name": "Dinta",
 		"slug": "fieldops",
 		"version": "1.0.0",
 		"orientation": "portrait",
@@ -10,14 +10,14 @@
 			[
 				"expo-image-picker",
 				{
-					"cameraPermission": "Allow FieldOps to capture attendance and survey evidence.",
+					"cameraPermission": "Allow Dinta to capture attendance and survey evidence.",
 					"microphonePermission": false
 				}
 			],
 			[
 				"expo-location",
 				{
-					"locationWhenInUsePermission": "Allow FieldOps to capture your location for field activities."
+					"locationWhenInUsePermission": "Allow Dinta to capture your location for field activities."
 				}
 			],
 			"expo-font",
@@ -36,7 +36,7 @@
 		"android": {
 			"adaptiveIcon": {
 				"foregroundImage": "./assets/adaptive-icon.png",
-				"backgroundColor": "#ffffff"
+				"backgroundColor": "#1170FF"
 			},
 			"predictiveBackGestureEnabled": false,
 			"permissions": [
